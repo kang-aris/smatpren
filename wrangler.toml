@@ -1,0 +1,9 @@
+name = "smatpren"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-28"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "smatpren-skus"
+database_id = "fb183a3b-0fbe-40cb-b2ff-24d3541e0f48"
